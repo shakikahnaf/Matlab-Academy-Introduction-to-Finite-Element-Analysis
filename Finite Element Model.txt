@@ -1,0 +1,16 @@
+Finite Element Model : 
+1. Setup -  Analysis Type, Geometry, Material Properties, Planar Type
+2. Boundary Conditions - Face BC, Edge BC, Vertex BC, ROM Interfaces
+3. Loads - Cell Load, Face Load, Edge Load, Vertex Load
+4. Initial Conditions - Cell IC, Face IC, Edge IC, Vertex IC 
+
+Analysis Type : 
+1. Structural Mechanics - Static, Modal, Transient, Frequency
+2. Heat Transfer - Static, Modal, Transient
+3. Electromagnetics - Electrostatic, Magnetostatic, Electric Harmonic, Magnetic Harmonic, DC Conduction 
+
+1. Structural Mechanics : 
+a. Static -  Objects in equilibrium
+b. Modal - The natural frequency in which objects vibrate 
+c. Transient - Object in time dependent stimulus like earthquake 
+d. Frequency - How object responds to periodic forces 
